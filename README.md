@@ -32,7 +32,7 @@
 
 ###
 
-<p align="left">Sou Luís Fernando Rodrigues Braga de BH, MG .... no futuro escrevo o resto<br><br>- 📚 Cursando Ciências Da Computação ...<br>- ⚡No meu tempo livre jogo, faço 3D e ainda programo</p>
+<p align="left">Sou Luís Fernando Rodrigues Braga de BH, MG <br><br>- 📚 Cursando Ciências Da Computação - PUC MINAS <br>- ⚡No meu tempo livre jogo, faço 3D e programo</p>
 
 ###
 
